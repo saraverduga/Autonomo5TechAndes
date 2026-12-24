@@ -1,6 +1,4 @@
-﻿-- TechAndes | Unidad 3 | Ejecutar por bloques en SSMS, en una instancia de práctica.
--- Comenzar con ambos nombres de base disponibles. No repetir los bloques de creación.
--- 01 | Nodos
+﻿
 USE master;
 GO
 CREATE DATABASE Nodo_Sierra;
